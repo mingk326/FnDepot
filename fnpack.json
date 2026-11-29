@@ -940,6 +940,22 @@
               "size": 51001689
             }
           }
+        },
+        "2.12.1": {
+          "changelog": "同步上游 v2.12.1：修复国际版账号 /v1/models 可能返回空列表（#502，global 模型目录探测主路改为强制三段式 CLI UA，与面板模型中心一致）；账号列表的排序方式与升降序在刷新或重开浏览器后保持，「清除筛选」会一并复位；积分收支折线图改为收支共用一根 Y 轴刻度，线高差就是真实数值差（#500）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），随包上游标识同步为 v2.12.1。",
+          "updated_at": "2026-11-29T13:45:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.31/wb2mgr-2.12.1-x86.fpk",
+              "sha256": "8a48750732ba16f4e3e0bd39fa00ec37bad8167980b84dc2837112a8003810dd",
+              "size": 57518082
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.31/wb2mgr-2.12.1-arm.fpk",
+              "sha256": "35741c4e8f8aa5849ecfc436eeca70254a298ecd09a12b417fa5b378994843ab",
+              "size": 51017117
+            }
+          }
         }
       }
     },
