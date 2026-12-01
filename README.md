@@ -39,11 +39,11 @@ https://cdn.jsdelivr.net/gh/mingk326/FnDepot@main/fnpack.json
 
 ## 其他应用
 
-- [WorkBuddy Manager 2.12.1 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.31/wb2mgr-2.12.1-x86.fpk)
-- [WorkBuddy Manager 2.12.1 arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.31/wb2mgr-2.12.1-arm.fpk)
-- 旧版：[2.12.0 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.30/wb2mgr-2.12.0-x86.fpk) / [arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.30/wb2mgr-2.12.0-arm.fpk) · [2.11.26 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.29/wb2mgr-2.11.26-x86.fpk) / [arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.29/wb2mgr-2.11.26-arm.fpk) · [2.11.25 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.28/wb2mgr-2.11.25-x86.fpk) / [arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.28/wb2mgr-2.11.25-arm.fpk)
+- [WorkBuddy Manager 2.12.2 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.01/wb2mgr-2.12.2-x86.fpk)
+- [WorkBuddy Manager 2.12.2 arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.01/wb2mgr-2.12.2-arm.fpk)
+- 旧版：[2.12.1 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.31/wb2mgr-2.12.1-x86.fpk) / [arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.31/wb2mgr-2.12.1-arm.fpk) · [2.12.0 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.30/wb2mgr-2.12.0-x86.fpk) / [arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.30/wb2mgr-2.12.0-arm.fpk) · [2.11.26 x86](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.29/wb2mgr-2.11.26-x86.fpk) / [arm](https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.11.29/wb2mgr-2.11.26-arm.fpk)
 
-WorkBuddy Manager 是 CodeBuddy 账号池管理控制台（内含 OpenAI 兼容反代网关），本包为飞牛原生 fpk，内置 Python 运行时与上游网关，不需要 Docker。默认面板端口 `7864`，自带网关默认仅监听 `127.0.0.1:7865`。2.12.1 同步上游 v2.12.1（国际版 `/v1/models` 空列表修复、账号列表排序记忆、积分收支折线共用刻度）；2.12.0 同步上游 v2.12.0（代理线路保存后即时生效、流式请求空闲 120 秒自动结束、出站 UA 对齐 `WorkBuddy/5.11.3`、数据库自动维护与手动压缩、账号级「不参与任务」开关）；2.11.26 同步上游 v2.11.23（Docker 修复版：镜像缺 su-exec、配置生成与权限；本包为原生 fpk 不受影响）；2.11.24 新增「自带网关监听地址」设置：可在安装向导或应用设置里改为 `0.0.0.0:7865` 供局域网直接调用（需注意网关密钥与防火墙，修改后重启生效）；2.11.22 把账号、密钥、用量数据库与上游配置迁到「文件管理 → 应用文件 → wbmgr」（`data/manager.db`、`upstream/`），升级自动迁移。
+WorkBuddy Manager 是 CodeBuddy 账号池管理控制台（内含 OpenAI 兼容反代网关），本包为飞牛原生 fpk，内置 Python 运行时与上游网关，不需要 Docker。默认面板端口 `7864`，自带网关默认仅监听 `127.0.0.1:7865`。2.12.2 同步上游 v2.12.2（请求日志按账号筛选、登录跨 IP 全局限速、首帧等待上限面板可调、代理测活提示细化）；2.12.1 同步上游 v2.12.1（国际版 `/v1/models` 空列表修复、账号列表排序记忆、积分收支折线共用刻度）；2.12.0 同步上游 v2.12.0（代理线路保存后即时生效、流式请求空闲 120 秒自动结束、出站 UA 对齐 `WorkBuddy/5.11.3`、数据库自动维护与手动压缩、账号级「不参与任务」开关）；2.11.26 同步上游 v2.11.23（Docker 修复版：镜像缺 su-exec、配置生成与权限；本包为原生 fpk 不受影响）；2.11.24 新增「自带网关监听地址」设置：可在安装向导或应用设置里改为 `0.0.0.0:7865` 供局域网直接调用（需注意网关密钥与防火墙，修改后重启生效）；2.11.22 把账号、密钥、用量数据库与上游配置迁到「文件管理 → 应用文件 → wbmgr」（`data/manager.db`、`upstream/`），升级自动迁移。
 
 安装后面板地址：`http://<NAS-IP>:7863/panel`，模型地址：`http://<NAS-IP>:7863/v1`。面板需**管理员密钥**（安装向导设置的密钥自动为管理员），普通密钥只能调用模型接口。
 
