@@ -956,6 +956,22 @@
               "size": 51017117
             }
           }
+        },
+        "2.12.2": {
+          "changelog": "同步上游 v2.12.2：请求日志支持按账号筛选（含「未采集」筛选，可看更早的回填积压）；登录接口新增跨 IP 全局限速，默认 1 分钟 60 次失败后返回 429（WB_LOGIN_RATE_MAX / WB_LOGIN_RATE_WINDOW 可调）；「设置 → 上游配置」新增首帧等待上限（30–600 秒，默认 120），长上下文请求不再偶发 502；静态 .js/.css 固定按标准 MIME 下发；代理线路测活提示区分协议/端口错误与目标被拦截。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），随包上游标识与 2.12.1 相同（网关二进制未变）。",
+          "updated_at": "2026-12-01T14:30:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.01/wb2mgr-2.12.2-x86.fpk",
+              "sha256": "088f43a184df1f45c1509c5507f398f9066d2e526cecf6de2a81b622107bc559",
+              "size": 57543443
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.01/wb2mgr-2.12.2-arm.fpk",
+              "sha256": "b08fc3791de0b3ce3a51a1e21d6a6eebe8dd152d300f58229bb64871fb9c61d7",
+              "size": 51029337
+            }
+          }
         }
       }
     },
