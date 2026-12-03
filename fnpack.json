@@ -972,6 +972,22 @@
               "size": 51029337
             }
           }
+        },
+        "2.12.3": {
+          "changelog": "同步上游 v2.12.3：每日任务面板按版本显示（切到国际版仅显示国际版适用的活跃上报与自动保活，#511）；修复分组密钥可能路由到组外账号（#510，组内无可用账号直接报错，不再回退默认池）；非 Docker 部署不再定时探测 docker（#509）；「只保留面板」不再关闭上游活跃上报（#513，避免国际版每日约 30 积分与国内版连登/抽奖中断）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），随包上游标识与 2.12.2 相同（网关二进制未变）。",
+          "updated_at": "2026-12-03T04:50:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.03/wb2mgr-2.12.3-x86.fpk",
+              "sha256": "d14395dccbcb6361225de121f3c155cc3b7d8ad0c02d6728dbd04bd1f9bd3991",
+              "size": 57575496
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.03/wb2mgr-2.12.3-arm.fpk",
+              "sha256": "852892303ae9098ee1bebcc9f8d3e966e709ea0df38b0fd66d5c60b6202e72b2",
+              "size": 51069626
+            }
+          }
         }
       }
     },
