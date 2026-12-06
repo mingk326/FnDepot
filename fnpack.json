@@ -1255,6 +1255,22 @@
               "size": 16280065
             }
           }
+        },
+        "0.3.36": {
+          "changelog": "安全加固（移植自英文版 BaaRai/ARTEX 0.7.x）：1) 模型客户端禁止跨源重定向，防止 API Key 与请求体被重定向到第三方；2) DNS enrichment 默认跟随部署解析器（/etc/resolv.conf 或 ARTEX_DNS_RESOLVERS），未配置时停用，不再使用硬编码公共 DNS；3) 沙箱清理失败不再静默（启动/暂停/删除/清理均上报错误）；4) 沙箱模式下缺少沙箱目标时拒绝在面板宿主机启动 stdio MCP，不再回退宿主执行。原生 fpk 默认 local 模式，沙箱相关改动需 ARTEX_SANDBOX_MODE=docker 部署才生效。功能、界面与数据库结构无其他变化。",
+          "updated_at": "2026-12-06T08:10:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/artexcn-2026.12.06/artexcn-0.3.36-x86.fpk",
+              "sha256": "09f69095c87a56bda477230f394bc0e68f4fa24d0d6bd66f902209206216cf8c",
+              "size": 18972048
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/artexcn-2026.12.06/artexcn-0.3.36-arm.fpk",
+              "sha256": "baeb2afa3be23596047bddd74a20305a4af49101e61174350dde412850957e05",
+              "size": 17811565
+            }
+          }
         }
       }
     }
