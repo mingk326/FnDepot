@@ -988,6 +988,22 @@
               "size": 51069626
             }
           }
+        },
+        "2.12.4": {
+          "changelog": "同步上游 v2.12.4：请求日志账号回填改按 completion tokens 对号，池内无可用账号的 503 行不再常驻「未回填」提示（#521）；HTML 条件请求支持 If-None-Match: * 返回 304（#520）；计费请求补上账号固定的 X-Machine-ID / X-Session-ID（#514）；同账号并发刷新串行合并并支持双进程从磁盘采纳新 token（#515）；systemd LogNamespace 下可读取上游日志（#516）；出站清洗被复述的注入身份句（#522）；账号权重说明补充分层规则（#517）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制已随上游重新编译。",
+          "updated_at": "2026-12-09T10:50:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.09/wb2mgr-2.12.4-x86.fpk",
+              "sha256": "d6465812e86e32150ad00478381c1fbef3f4861cb2540957369309e0dd6904d2",
+              "size": 57590926
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.09/wb2mgr-2.12.4-arm.fpk",
+              "sha256": "48bc896be7772e82d68d15e3c612d0064ff306d25241f3d933b0e30e4c096544",
+              "size": 51079776
+            }
+          }
         }
       }
     },
