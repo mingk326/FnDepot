@@ -1004,6 +1004,22 @@
               "size": 51079776
             }
           }
+        },
+        "2.12.5": {
+          "changelog": "同步上游 v2.12.5：上游不支持的内容类型（如 input_audio）不再轮完整账号池，首遇即返回 400 并透传上游原文、不换号不罚号（#530）；账号备注显示到仪表盘、用量与日志的账号列与筛选（#528）；Anthropic / Responses 协议补齐（tool_result 错误标记、interleaved thinking 不再重叠、content_filter 映射 refusal/incomplete、top_k 与 strict 不再被丢弃，#527）；长期未活动账号（超 7 天无成功对话）显示弱提示并引导刷新积分（#523）；更新器在内存或磁盘余量偏低时给出资源提示（#526）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-12T14:22:06Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.12/wb2mgr-2.12.5-x86.fpk",
+              "sha256": "931174bbab538218b79155ad51bb97c06c63806c9daafab7ec55b9fc7803994a",
+              "size": 57597465
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.12/wb2mgr-2.12.5-arm.fpk",
+              "sha256": "0ccf2567c39a3dca98defa0efe3f22b4e41d8fc924cebd02cb5936911cf9d6d2",
+              "size": 51085643
+            }
+          }
         }
       }
     },
