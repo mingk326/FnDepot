@@ -1020,6 +1020,22 @@
               "size": 51085643
             }
           }
+        },
+        "2.12.6": {
+          "changelog": "同步上游 v2.12.6：新增按 key 查询用量明细（GET /api/keys/{id}/usage，#531），/api/logs 支持 from/to 时间窗；修复资源点包被算进积分余额（只统计 CapacityUnit=credits 的套餐，#534）；修复 socks5:// 被当成 socks5h:// 远端解析 DNS（socks5:// 改本机解析后再交给代理，#503）；新增 upstream.device_headers（默认 hub，设为 off 或 WB2A_DEVICE_HEADERS=off 可关闭 X-Machine-ID / X-Session-ID 做 A/B，#516）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-15T05:43:47Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.15/wb2mgr-2.12.6-x86.fpk",
+              "sha256": "175566b0a4e9d84fa415984c85ff8204481e5441ae174be20431141ff76e7aaa",
+              "size": 57615675
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.15/wb2mgr-2.12.6-arm.fpk",
+              "sha256": "18b74dbddcb1f5c2f0d87bb56a56e3df2eae460304f5b7aa8eddf1037405190a",
+              "size": 51095269
+            }
+          }
         }
       }
     },
