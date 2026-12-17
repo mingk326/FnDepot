@@ -1036,6 +1036,22 @@
               "size": 51095269
             }
           }
+        },
+        "2.12.7": {
+          "changelog": "同步上游 v2.12.7：新增裸模型名跨域负载均衡（设置 → 上游 → 并发与熔断，off 默认 / merge / cn_first，PR #536，上游补丁同步提供 pool.cross_realm 与 WB2A_CROSS_REALM）；修复国际版积分只显示 100（同时接受 credit / credits，仍排除 point 资源点包，#535）；修复 systemd 模式账号回填恒为空（兼容带主机名的 short-iso-precise，优先读取重定向日志文件，#539）；修复 SQLite WAL 不受支持时的 database disk I/O error（自动降级 DELETE journal 模式，#538）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-16T12:05:54Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.16/wb2mgr-2.12.7-x86.fpk",
+              "sha256": "6359d2380069926a10f4449d5f51a9b42cfa809de256e7b574b070ac07d6ea4d",
+              "size": 57621482
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.16/wb2mgr-2.12.7-arm.fpk",
+              "sha256": "3c82b4a0dc127057f4ff64332022db7e0b84a9e29b7f40900f78ab3986c3c020",
+              "size": 51098560
+            }
+          }
         }
       }
     },
