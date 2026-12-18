@@ -1052,6 +1052,22 @@
               "size": 51098560
             }
           }
+        },
+        "2.12.8": {
+          "changelog": "同步上游 v2.12.8：修复调用日志的账号列一直为空（#542 / PR #543：cn 限定密钥的模型名与日志模型名不匹配，匹配前做 cn:/global: 前缀归一化，同名模型优先匹配明确标注版本的请求）；修复流式工具调用后续空 id 分片覆盖有效 call_id（#547，首片缺 id 补 call_wb_…、缺 type 补 function、允许后续分片补工具名）；完善双容器部署数据库 disk I/O error 的启动提示（#538）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-18T06:13:00Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.18/wb2mgr-2.12.8-x86.fpk",
+              "sha256": "c3941ad76ea15bdf0d9155854b1ad3a381ab8cf3c8439a5391dd071c642e1842",
+              "size": 57626161
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.18/wb2mgr-2.12.8-arm.fpk",
+              "sha256": "8a84e595d4633a79afb15a84fb78fa4cfbf4e33bb48d525f1e9bf9912aa0e3fb",
+              "size": 51105030
+            }
+          }
         }
       }
     },
