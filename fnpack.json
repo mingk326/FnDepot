@@ -1068,6 +1068,22 @@
               "size": 51105030
             }
           }
+        },
+        "2.12.9": {
+          "changelog": "同步上游 v2.12.9：新增账号管理页批量勾选（批量停用 / 启用 / 删除，#553）；修复「需重登」误报与恢复后不消失（#546）；修复 docker-compose 下请求日志账号列为空（#548）；修复升级后浏览器命中 304 旧 HTML（ETag 改内容哈希，#554）；修复整页无滚动条（#549）；流式请求客户端断开不再误判（#481）；低配机更新提示补充磁盘 IO 等待（#526）。上游网关源码未变（upstream-id 同 2.12.8），网关二进制沿用同源构建；本包为原生 fpk，保留飞牛定制。",
+          "updated_at": "2026-12-22T15:09:55Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.22/wb2mgr-2.12.9-x86.fpk",
+              "sha256": "40e0e9871c29464db24c3cb6df8a8d3de9fe5a276fff77d89989b9806850ef9a",
+              "size": 57654004
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.22/wb2mgr-2.12.9-arm.fpk",
+              "sha256": "46888227544562b98b37cdb4f065edcbd34f5a6fe22201bc3520b51eaa04ec74",
+              "size": 51137845
+            }
+          }
         }
       }
     },
