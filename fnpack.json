@@ -1084,6 +1084,22 @@
               "size": 51137845
             }
           }
+        },
+        "2.12.10": {
+          "changelog": "同步上游 v2.12.10：新增国际版每日签到（每次 25 积分）；国际版新账号自动初始化与 14017 冷却自愈（WB_GLOBAL_AUTO_INIT=0 可关）；新增 WorkBuddy 桌面端账号切换（默认关闭，原生部署需 deploy/enable-desktop-switch.sh 启用）；修复国际版签到设备指纹一致性；批量签到改为逐号错峰（默认 5–15 秒，WB_CHECKIN_DELAY_* 可调）并跳过已禁用/失效账号；软拒绝不再自动追打；修复 Docker 降权后 docker.sock 组权限；修复 Responses 流式回答显示（#571）与 Windows 启动器卡顿（#569）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-23T13:27:07Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.23/wb2mgr-2.12.10-x86.fpk",
+              "sha256": "eb61af9a07fbf33fb209473f7995dd36c307a7d16dc89cc7206685375ef233cf",
+              "size": 57698766
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.23/wb2mgr-2.12.10-arm.fpk",
+              "sha256": "809233303964c1ec98e18099638645e4d0501a292eaaf780ac0f02883bcc61cb",
+              "size": 51181248
+            }
+          }
         }
       }
     },
