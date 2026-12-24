@@ -1100,6 +1100,22 @@
               "size": 51181248
             }
           }
+        },
+        "2.12.12": {
+          "changelog": "同步上游 v2.12.12（含 v2.12.11）：模型中心新增生图台 / 生视频台，网关新增 /v1/images/generations、/v1/images/edits、/v1/videos 等媒体接口（按上游回执扣费、支持视频任务查询与流式下载）；不再显示账号保护预警横幅；/v1/tools/search 共用 32MB 请求体上限（超限 413，#574）；修复媒体生成 token 用量重复计入额度、视频任务后台对账轮转、工具搜索接口错误码兼容。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-24T14:50:34Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.24/wb2mgr-2.12.12-x86.fpk",
+              "sha256": "ee148c913003e5ba7b4a69e5b4119944ab91da6d6fd74d2e16f598f607a5f340",
+              "size": 57917558
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.24/wb2mgr-2.12.12-arm.fpk",
+              "sha256": "4ff0c46fa25084421bfef39712167f59f86e0c6e691b9f9f190acca79e55da3d",
+              "size": 51394441
+            }
+          }
         }
       }
     },
