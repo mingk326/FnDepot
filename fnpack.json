@@ -1116,6 +1116,22 @@
               "size": 51394441
             }
           }
+        },
+        "2.12.13": {
+          "changelog": "同步上游 v2.12.13：OpenAI 兼容客户端把 stop 传成单个字符串时自动转为数组发给上游（空字符串忽略）；上游明确返回 retry_policy.retry=false 的参数错误（#577）时直接返回 400 并保留上游原文，不再轮转整个账号池后报 503。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-25T12:06:31Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.25/wb2mgr-2.12.13-x86.fpk",
+              "sha256": "f7453fb8472f0b1e802d504026b8fe9aa16235578f529ffb980dc8cc7717f41b",
+              "size": 57919895
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.25/wb2mgr-2.12.13-arm.fpk",
+              "sha256": "2c42de599b5d3bcbe9aa6483d9f082cee5e55e6252d02fc7688ff1ec91abea3e",
+              "size": 51389746
+            }
+          }
         }
       }
     },
