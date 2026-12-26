@@ -1132,6 +1132,22 @@
               "size": 51389746
             }
           }
+        },
+        "2.13.1": {
+          "changelog": "同步上游 v2.13.1：新增按额度排队（任务→计划任务，默认关闭）、图片上下文预算（默认关闭，需 Pillow 13+，未随包捆绑）、每分钟请求数限制（单密钥与网关总上限，超限 429）、企业微信重登提醒（默认关闭）、复制邀请链接；修复生图/视频切页丢进度与结果、媒体请求日志账号匹配（本地拒绝不再提示回填）、账号保护复核面板、流式请求中断后部分分组持续 503、登录与移动端问题、更新弹窗与 Windows 更新；安全：版本信息收敛、退出登录注销本次续期会话、加强写入请求来源检查、隐藏上游故障中的代理凭据。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置）；上游网关源码未变（upstream-id 同 2.12.13），网关二进制沿用同源构建。",
+          "updated_at": "2026-12-26T11:44:03Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.26/wb2mgr-2.13.1-x86.fpk",
+              "sha256": "75dbbfee3c3ef223dbdb85b4e0da2b0a30157dd473e2dda1d60397f72acbc08b",
+              "size": 58049406
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.26/wb2mgr-2.13.1-arm.fpk",
+              "sha256": "8c22e9ac26225e2c85399d93de7e0be8e12371d2fbec216d1b4a8cb8884cd613",
+              "size": 51524684
+            }
+          }
         }
       }
     },
