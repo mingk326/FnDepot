@@ -631,7 +631,7 @@
     },
     "wbmgr": {
       "display_name": "WorkBuddy Manager",
-      "desc": "腾讯 CodeBuddy 账号池管理控制台，内置 OpenAI 兼容反代网关：扫码纳管、定时签到保活、多密钥分发、IP 与模型白名单、调用日志与用量统计。本包为飞牛原生 fpk，内置 Python 运行时与上游网关，无需 Docker。 账号与用量数据存放在应用共享目录：文件管理 → 应用文件 → wbmgr（data/manager.db、upstream/）。",
+      "desc": "腾讯 CodeBuddy 账号池管理面板，内置 OpenAI 兼容反代网关：扫码纳管、定时签到、多密钥分发、白名单、用量统计与生图 / 生视频。飞牛原生 fpk，无需 Docker；数据在「应用文件 → wbmgr」。",
       "platform": [
         "x86",
         "arm"
@@ -1139,13 +1139,13 @@
           "packages": {
             "x86": {
               "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.26/wb2mgr-2.13.1-x86.fpk",
-              "sha256": "75dbbfee3c3ef223dbdb85b4e0da2b0a30157dd473e2dda1d60397f72acbc08b",
-              "size": 58049406
+              "sha256": "617a57f38cfccc5c189b12afa6051ab86f6ac6f452dc5953cdb8bbe02fa27be0",
+              "size": 58049258
             },
             "arm": {
               "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.26/wb2mgr-2.13.1-arm.fpk",
-              "sha256": "8c22e9ac26225e2c85399d93de7e0be8e12371d2fbec216d1b4a8cb8884cd613",
-              "size": 51524684
+              "sha256": "e3d4fab77ac26c925102bc0b7f977ba67a6275ce9b7267de0912f6f8128b3466",
+              "size": 51524534
             }
           }
         }
