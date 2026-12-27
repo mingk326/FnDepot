@@ -1148,6 +1148,22 @@
               "size": 51524534
             }
           }
+        },
+        "2.13.2": {
+          "changelog": "同步上游 v2.13.2：手机上的线路设置重排（权重可直接输入或加减、停用提示影响）；编辑 / 批量导入线路时换成无需认证的地址会清除原凭据；修复代理线路保存后上游不生效、绑定账号持续 503（单文件挂载 config.json 时自动合并重启）；新建线路权重与启用状态保留，停用线路不参与自动选择；宿主机更新支持 OpenRC / systemd（WB_SERVICE_NAME）；费用统计按实际调用模型估价并修复重建丢失输入费用、并发写遗漏用量；修复部分视频请求重复计积分（不影响到账）；新增 Kimi K3.2 Flash 参考费用（12-22 起全天同价，不会自动改写旧日志）。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-27T05:29:22Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.27/wb2mgr-2.13.2-x86.fpk",
+              "sha256": "8217283a363702c7fc8cefdbe6e0d0289cfa2cfcd0ef6bca8f9fbcfffd11b8c1",
+              "size": 58079525
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.27/wb2mgr-2.13.2-arm.fpk",
+              "sha256": "b432c060b92009ba513f6f232bc71c939c0a44cb34388bd569cff79c767b3392",
+              "size": 51555037
+            }
+          }
         }
       }
     },
