@@ -1164,6 +1164,22 @@
               "size": 51555037
             }
           }
+        },
+        "2.16.1": {
+          "changelog": "同步上游 v2.16.1（含 2.14.0 / 2.15.0 / 2.16.0）：新增单账号接单（默认关闭）、按模型设置系统提示词、单账号保留积分、Anthropic 网页搜索、临期积分优先（默认关闭）；新增签到状态查询、今日官方用量（今天 / 7 天 / 本月）、按版本导出 OpenCode / Claude Code 配置、模型活动信息；修复刚续期又提示重登、面板与网关重复续期、新标签页跳回登录页、余额反复查询、模型不存在误报 503、流式分块丢字、工具调用范围与模型列表兼容等；安全：扫码授权归属校验、日志与抓包脱敏加强、国际版关闭后不跨版本续期、刷新接口拒绝重定向、Linux 新建账号文件权限 0640。本包为原生 fpk：保留飞牛定制（数据存应用共享目录、自带网关监听地址可配置），网关二进制随上游重新编译。",
+          "updated_at": "2026-12-28T14:32:54Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.28/wb2mgr-2.16.1-x86.fpk",
+              "sha256": "769a51ee7dbc6d7a87c779533ac407273bab2b8aac0b58659410c0a4347501df",
+              "size": 58479071
+            },
+            "arm": {
+              "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.28/wb2mgr-2.16.1-arm.fpk",
+              "sha256": "cfff73560064d95c2b85b125be367f1bbe73f209c39060a3b7fa01fffea076fb",
+              "size": 51935932
+            }
+          }
         }
       }
     },
