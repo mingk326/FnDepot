@@ -1235,13 +1235,13 @@
           "packages": {
             "x86": {
               "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.30/wb2mgr-2.19.3-x86.fpk",
-              "sha256": "2a3f1cb0f16bef0035b12ee71ccd198116333478a36dd5ad3f37e60f00cd91a7",
-              "size": 58711051
+              "sha256": "b0a57bc7ef1011c5dea9d38fb77c5f0123519fbbec856a6d2ac066239fb48304",
+              "size": 59001190
             },
             "arm": {
               "download_url": "https://github.com/mingk326/FnDepot/releases/download/wbmgr-2026.12.30/wb2mgr-2.19.3-arm.fpk",
-              "sha256": "2536184b9a9f41c4c1b3a2041561bf055ab373418e6ebd53d318cc92d6e28337",
-              "size": 52165095
+              "sha256": "72f7796156e683969e11ca464e9a2912a35d7d0cff42e4a752431957479e2fbb",
+              "size": 52472792
             }
           }
         }
